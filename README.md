@@ -30,7 +30,3 @@ This project analyzes NFL regular season performance to predict Super Bowl winne
 - **nfl_data_py** - NFL data API
 - **NumPy** - Numerical computations
 
-## Installation
-
-1. Clone the repository:
-```bash
